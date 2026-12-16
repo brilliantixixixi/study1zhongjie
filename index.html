@@ -845,5 +845,19 @@
 
     jsPsych.run(timeline);
 </script>
+    <!-- 实验暂停覆盖层 -->
+<div id="pause-overlay" style="
+    position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+    background-color: rgba(0, 0, 0, 0.85);
+    color: white; display: flex; align-items: center; justify-content: center;
+    text-align: center; font-size: 1.5em; z-index: 9999;
+    pointer-events: all;
+">
+    <div>
+        <h2>⏸️ 实验暂停</h2>
+        <p>当前实验数据正在审核中，暂时无法继续作答。</p>
+        <p>请稍后刷新页面重试，感谢您的理解与配合！</p>
+    </div>
+</div>
 </body>
 </html>
